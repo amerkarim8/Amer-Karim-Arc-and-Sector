@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-arc-and-sector",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arc and sector by Amer Karim: radians, arc length, sector and segment area, chord length, and angular speed on a circle",
+  "type": "commonjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
